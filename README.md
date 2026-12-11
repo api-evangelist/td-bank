@@ -80,7 +80,6 @@ Everything profiled for TD Bank is published on APIs.io rather than in this repo
 - [TD Bank Rewards API](https://apis.io/apis/td-bank/rewards-api/) — TD Open Banking Rewards API v1.0.0 returns reward program and membership information for the currently authenticated user — designed to track rewards…
 - [TD Bank Notifications API](https://apis.io/apis/td-bank/notifications-api/) — Notifications API — retrieves alerts about significant changes on the TD/Akoya network, including planned/unplanned maintenance outages and consent events…
 - [TD Online Mart Recurring Payment API](https://apis.io/apis/td-bank/td-online-mart-recurring-payment-api/) — TD Merchant Solutions Recurring Payment API (Worldline-backed gateway) — lets merchants schedule and process recurring membership / subscription card…
-- [TD Bank Accounts API](https://apis.io/apis/td-bank/td-bank-accounts-api/) — The Accounts API from TD Bank — 3 operation(s) for accounts.
 - [TD Bank Apps API](https://apis.io/apis/td-bank/td-bank-apps-api/) — The Apps API from TD Bank — 2 operation(s) for apps.
 - [TD Bank Bill Payments API](https://apis.io/apis/td-bank/td-bank-bill-payments-api/) — The Bill Payments API from TD Bank — 1 operation(s) for bill payments.
 - [TD Bank Clusters API](https://apis.io/apis/td-bank/td-bank-clusters-api/) — The Clusters API from TD Bank — 2 operation(s) for clusters.
@@ -90,31 +89,49 @@ Everything profiled for TD Bank is published on APIs.io rather than in this repo
 - [TD Bank Service Tokens API](https://apis.io/apis/td-bank/td-bank-service-tokens-api/) — The Service Tokens API from TD Bank — 1 operation(s) for service tokens.
 - [TD Bank Subscriptions API](https://apis.io/apis/td-bank/td-bank-subscriptions-api/) — The Subscriptions API from TD Bank — 1 operation(s) for subscriptions.
 - [TD Bank Tokens API](https://apis.io/apis/td-bank/td-bank-tokens-api/) — The Tokens API from TD Bank — 3 operation(s) for tokens.
+- [TD Bank Accounts API](https://apis.io/apis/td-bank/td-bank-accounts-api/) — The Accounts API from TD Bank, for accounts.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Td Bank Webhooks](https://apis.io/asyncapis/td-bank/td-bank-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Td Bank Agentic Access](https://apis.io/agentic-access/td-bank/td-bank-agentic-access/)
+- [TD Bank Agentic Access](https://apis.io/agentic-access/td-bank/td-bank-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
 - [TD Bank FDX Account](https://apis.io/schemas/td-bank/td-bank-account/)
+- [AccountDetailed](https://apis.io/schemas/td-bank/td-bank-account-detailed/)
+- [AccountList](https://apis.io/schemas/td-bank/td-bank-account-list/)
+- [App](https://apis.io/schemas/td-bank/td-bank-app/)
+- [BillPayment](https://apis.io/schemas/td-bank/td-bank-bill-payment/)
 - [TD Bank FDX Consent](https://apis.io/schemas/td-bank/td-bank-consent/)
+- [ConsentRevocation](https://apis.io/schemas/td-bank/td-bank-consent-revocation/)
 - [TD Bank FDX Customer](https://apis.io/schemas/td-bank/td-bank-customer/)
+- [Notification](https://apis.io/schemas/td-bank/td-bank-notification/)
+- [Payee](https://apis.io/schemas/td-bank/td-bank-payee/)
+- [RewardProgram](https://apis.io/schemas/td-bank/td-bank-reward-program/)
+- [Statement](https://apis.io/schemas/td-bank/td-bank-statement/)
+- [TaxForm](https://apis.io/schemas/td-bank/td-bank-tax-form/)
 - [TD Bank FDX Transaction](https://apis.io/schemas/td-bank/td-bank-transaction/)
+- [TransactionList](https://apis.io/schemas/td-bank/td-bank-transaction-list/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Td Bank Account Structure](https://apis.io/json-structure/td-bank/td-bank-account-structure/)
+- [TD Bank Account Structure](https://apis.io/json-structure/td-bank/td-bank-account-structure/)
 
 #### JSON-LD (1)
 
@@ -132,12 +149,12 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Td Bank Account Example](https://apis.io/examples/td-bank/td-bank-account-example/)
-- [Td Bank Consent Example](https://apis.io/examples/td-bank/td-bank-consent-example/)
-- [Td Bank Customer Example](https://apis.io/examples/td-bank/td-bank-customer-example/)
-- [Td Bank Notification Example](https://apis.io/examples/td-bank/td-bank-notification-example/)
-- [Td Bank Token Example](https://apis.io/examples/td-bank/td-bank-token-example/)
-- [Td Bank Transaction Example](https://apis.io/examples/td-bank/td-bank-transaction-example/)
+- [TD Bank Account Example](https://apis.io/examples/td-bank/td-bank-account-example/)
+- [TD Bank Consent Example](https://apis.io/examples/td-bank/td-bank-consent-example/)
+- [TD Bank Customer Example](https://apis.io/examples/td-bank/td-bank-customer-example/)
+- [TD Bank Notification Example](https://apis.io/examples/td-bank/td-bank-notification-example/)
+- [TD Bank Token Example](https://apis.io/examples/td-bank/td-bank-token-example/)
+- [TD Bank Transaction Example](https://apis.io/examples/td-bank/td-bank-transaction-example/)
 
 #### Collections (23)
 
@@ -167,6 +184,26 @@ Postman and Open Collection request collections.
 - [TD Bank Account Basic Accounts Tokens API](https://apis.io/collections/td-bank/open-td-bank-tokens-api/)
 - [TD Bank Account Basic Accounts Transactions API](https://apis.io/collections/td-bank/open-td-bank-transactions-api/)
 
+#### Overlays (15)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [TD Bank Accounts Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-accounts-api-phrasing-overlay/)
+- [TD Bank Apps Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-apps-api-phrasing-overlay/)
+- [TD Bank Bill Payments Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-bill-payments-api-phrasing-overlay/)
+- [TD Bank Clusters Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-clusters-api-phrasing-overlay/)
+- [TD Bank Consents Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-consents-api-phrasing-overlay/)
+- [TD Bank Customers Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-customers-api-phrasing-overlay/)
+- [TD Bank Notifications Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-notifications-api-phrasing-overlay/)
+- [TD Bank Payees Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-payees-api-phrasing-overlay/)
+- [TD Bank Rewards Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-rewards-api-phrasing-overlay/)
+- [TD Bank Service Tokens Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-service-tokens-api-phrasing-overlay/)
+- [TD Bank Statements Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-statements-api-phrasing-overlay/)
+- [TD Bank Subscriptions Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-subscriptions-api-phrasing-overlay/)
+- [TD Bank Tax Forms Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-tax-forms-api-phrasing-overlay/)
+- [TD Bank Tokens Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-tokens-api-phrasing-overlay/)
+- [TD Bank Transactions Api Phrasing Overlay](https://apis.io/overlays/td-bank/td-bank-transactions-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -178,55 +215,61 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Td Bank Authentication](https://apis.io/security/td-bank/td-bank-authentication/)
-- [Td Bank Domain Security](https://apis.io/security/td-bank/td-bank-domain-security/)
+- [TD Bank Authentication](https://apis.io/security/td-bank/td-bank-authentication/)
+- [TD Bank Domain Security](https://apis.io/security/td-bank/td-bank-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Td Bank Scopes](https://apis.io/scopes/td-bank/td-bank-scopes/)
+- [TD Bank Scopes](https://apis.io/scopes/td-bank/td-bank-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Td Bank Plans Pricing](https://apis.io/plans/td-bank/td-bank-plans-pricing/)
+- [TD Bank Plans Pricing](https://apis.io/plans/td-bank/td-bank-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Td Bank Rate Limits](https://apis.io/rate-limits/td-bank/td-bank-rate-limits/)
+- [TD Bank Rate Limits](https://apis.io/rate-limits/td-bank/td-bank-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Td Bank Finops](https://apis.io/finops/td-bank/td-bank-finops/)
+- [TD Bank Finops](https://apis.io/finops/td-bank/td-bank-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.td.com/)
-- [Documentation](https://docs.pat.openbanking.amcb.developer.td.com/)
+- [Getting started](https://docs.akoya.com/guides/getting-started)
+- [Pricing](https://www.td.com/ca/en/investing/direct-investing/pricing)
+- [Sign up](https://www.td.com/ca/en/investing/direct-investing/registered-accounts/rdsp)
+- [Support](https://www.td.com/us/en/personal-banking/help-center)
+- [Changelog](https://www.td.com/ca/en/about-td/for-investors/investor-relations/share-information/whats-new)
+- [Blog](https://www.td.com/ca/en/asset-management/insights/blog)
+- [Security](https://www.td.com/us/en/commercial-banking/security)
 - [Terms of service](https://www.td.com/us/en/personal-banking/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 35.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 45.1 |
+| Discoverability | 78.6 |
+| Contract quality | 51.1 |
 | Contract governance | 27.3 |
-| Operational transparency | 23.7 |
-| Developer ergonomics | 31.0 |
-| Access clarity | 18.4 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 32.1 |
+| Access clarity | 21.3 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 24.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -249,6 +292,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 29.9** — Banking & Open Finance
 
